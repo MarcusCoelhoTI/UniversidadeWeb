@@ -1,0 +1,14 @@
+# Arquivos compilados
+build/
+bin/
+*.class
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações locais
+.metadata/
+.settings/.com_aptana_*
+.DS_Store
+Thumbs.db
